@@ -1,0 +1,19 @@
+# Google Apps Script files
+.clasp.json
+.claspignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Credentials
+credentials.json
+token.json
+
